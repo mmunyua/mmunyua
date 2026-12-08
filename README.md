@@ -35,7 +35,7 @@
 ---
 
 ### 📫 Connect With Me
-- **LinkedIn:** [linkedin.com/in/yourprofile](https://www.linkedin.com/in/mary-munyua/)
+- **LinkedIn:** [Profile](https://www.linkedin.com/in/mary-munyua/)
 
 <!--
 **MMunyua/mmunyua** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
