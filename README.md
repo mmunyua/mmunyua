@@ -28,15 +28,16 @@
 -->
 ---
 
-### 🧰 Diagnostic & Development Toolkit
+### 🧰 Toolkit
 
-| Domain | Tools & Technologies |
-| :--- | :--- |
-| **Auth & Security** | OAuth 2.0, OIDC, SAML, JWT, Supabase Auth, 2FA/SSO debugging |
-| **Databases** | PostgreSQL, MySQL, MongoDB, Supabase |
-| **Automation & Scripting** | Python, n8n, Docker, REST APIs, Bash |
-| **Frontend & Debugging** | React, TypeScript/JavaScript, Browser DevTools, Postman / REST Clients |
-| **Support Operations** | Zendesk, Technical Documentation & Root Cause Analysis (RCA) |
+| | |
+|---|---|
+| **Languages** | Python, JavaScript, SQL, Bash |
+| **Data and logs** | PostgreSQL, Elasticsearch, Kibana |
+| **Platforms** | Linux/Unix, GCP, Azure, Docker, Git |
+| **APIs and auth** | REST, GraphQL, Postman, curl, SAML, SCIM, OAuth, OIDC |
+| **AI and automation** | Model Context Protocol (MCP), n8n, prompt design (Vertex AI) |
+| **Support tools** | Zendesk, Slack, incident communication, documentation |
 
 ---
 
