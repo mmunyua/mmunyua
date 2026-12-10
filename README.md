@@ -1,13 +1,19 @@
 ## Hi there 👋🏾
 
-**Technical Support Engineer** with a background supporting developers and teams, and resolving complex problems in both SaaS and self-managed environments. I bridge the gap between technology and end user success. I truly enjoy reproducing issues, tracing logs, documentation and building automations and workflow tools that reduce time-to-resolution.
+**Technical Support Engineer** with a background supporting developers and teams, and resolving complex problems in both SaaS and self-managed environments. I help developers get unstuck. I've debugged APIs live with customers, worked through authentication integrations, and turned one-off fixes into documentation that stopped the same tickets coming back.
 
 ---
 
-### 🔍 I can help SaaS, Self-managed and hybrid environments with...
-- **Authentication & Identity:** Troubleshooting OAuth 2.0, OpenID Connect (OIDC), SAML/SCIM, SSO permissions, and integrations especially using Okta and Entra ID.
-- **Database & Backend Diagnostics:** API troubleshooting, querying and debugging.
-- **Support Automation & Tooling:** End-to-end ticket lifecycle management, Incident response communication, Diagnostic triage, log and root cause analysis, Environment reproduction, Support runbooks creation and workflow automation, Knowledge Base articles creation and Public Documentation.
+### 🔍 What I do
+- **API and integration support**: REST and GraphQL troubleshooting, live endpoint-level debugging, SAML, SCIM and OAuth/OIDC integrations
+- **Finding root cause**: log analysis in Elasticsearch/Kibana, PostgreSQL queries, reproducing customer issues in my own test environments before escalating
+- **Support that scales**: reproducible bug reports for Engineering, KB articles, and internal workflows for a distributed support team
+- **Agentic AI support**: troubleshooting MCP server connections and agent-to-tool authentication
+
+### 🌱 What I'm building and learning
+- AI agent workflows with n8n and MCP-compatible integrations, connecting APIs to automate repetitive tasks
+- Home-lab test tenants for identity providers, so I can reproduce authentication behavior end to end
+- Deeper skills in PostgreSQL, Linux and telemetry tools usage
 <!--
 ---
 
